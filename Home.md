@@ -39,14 +39,8 @@ masuk tombol makanan dan minuman, tampil:
 
 ## 3. Dashboard Transaksi
 masuk tombol transaksi, tampil:
-	1. List order
-		*  Nama pemesan
-		*  Alamat pemesan
-		*  ID order
-		*  Nama menu yang dipilih
-		*  harga satuan
-		*  harga total
-		*  status (proses verifikasi, dibuat text field)
+	### List order
+	Nama pemesan, Alamat pemesan, ID order, Nama menu yang dipilih, harga satuan, harga total, status (proses verifikasi, dibuat text field)
 
 	   ## tombol update (pada android ada ini, website tidak), proses akan kita sesuaikan kembali dengan bagian android
 		### ubah pesanan
