@@ -41,18 +41,18 @@ masuk tombol makanan dan minuman, tampil:
 3. Dashboard Transaksi
 masuk tombol transaksi, tampil:
 	- List order
-		= Nama pemesan
-		- Alamat pemesan
-		= ID order
-		= Nama menu yang dipilih
-		= harga satuan
-		= harga total
-		= status (proses verifikasi, dibuat text field)
-	     _tombol update (pada android ada ini, website tidak)
-		_hapus menu
-		_tambah menu
-	     - tombol verifikasi status
-	     - diskusi menu
+		*  Nama pemesan
+		* Alamat pemesan
+		* ID order
+		* Nama menu yang dipilih
+		* harga satuan
+		* harga total
+		* status (proses verifikasi, dibuat text field)
+	   ## tombol update (pada android ada ini, website tidak)
+		### hapus menu
+		### tambah menu
+	     * tombol verifikasi status
+	     * diskusi menu
 
 #  Untuk halaman home dan setting ataupun profile isinya akan menyesuiakan dengan fitur yang akan kita kerjakan. branch yang perlu dibuat sementara ini adalah sbb:
 
