@@ -5,14 +5,13 @@ Welcome to the WebInterface wiki!
 2. Dashboard untuk daftar menu makanan dan minuman
 3. Dashboard untuk transaksi
 
-#  Perlu diketahui bahwa requirement untuk website kita saat ini adalah sbb:
+# Perlu diketahui bahwa requirement untuk website kita saat ini adalah sbb:
 
-1. login 
-1. registrasi awal (resto dan laundry)
+1. login & registrasi resto
 2. dashboard resto -> list menu, kelola menu
 3. dashboard transaksi -> list order (status harus ada) , list nota (data pelangggan order)
 
-1. Login dan Registrasi
+## 1. Login dan Registrasi
 - jenis resto
 - nama toko
 - nama pemilik
@@ -22,7 +21,7 @@ Welcome to the WebInterface wiki!
 - alamat
 - maps untuk pin pada alamat.
 
-2. Dashboard Resto
+## 2. Dashboard Resto
 - Tombol Kelola Menu Makanan dan Minuman
 masuk tombol makanan dan minuman, tampil:
 
@@ -38,7 +37,7 @@ masuk tombol makanan dan minuman, tampil:
 	- Harga terbaru
 	- foto
 
-3. Dashboard Transaksi
+## 3. Dashboard Transaksi
 masuk tombol transaksi, tampil:
 	- List order
 		*  Nama pemesan
